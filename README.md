@@ -53,7 +53,36 @@ I am a passionate engineering student from **Oran - Nedroma, Algeria**, currentl
 * 💬 **Discord ID:** `med_ma7`
 * 🎮 **Epic Games ID:** `Med_M-A`
 * 📍 **Location:** Oran - Nedroma, Algeria
+---
 
+
+---
+
+### 🌐 Connect with Me (El-Amine):
+
+<p>
+<a href="https://www.linkedin.com/in/medma7/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/MedMA07"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://linktr.ee/el.amine.m"><img src="https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white"/></a>
+<a href="https://www.instagram.com/medma_7/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="https://t.me/med_ma7"><img src="https://img.shields.io/badge/Telegram-26A8E1?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+<a href="https://api.whatsapp.com/send/?phone=213668598710"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
+<a href="https://www.facebook.com/medma07"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
+<a href="https://www.snapchat.com/add/med_ma7"><img src="https://img.shields.io/badge/Snapchat-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black"/></a>
+</p>
+
+📧 **Email:** elaminemed.ad@gmail.com <br>
+📱 **Phone/WhatsApp:** +213 668 59 87 10 <br>
+📍 **Location:** Oran, Algeria
+
+
+<div align="center">
+
+*Always open to internships, technical collaborations, and new challenges!*
+
+**⭐ If this project helped you, don't forget to star the repository! ⭐**
+
+</div>
 ---
 
 ### ☕ Support My Work (Donations):
