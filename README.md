@@ -1,5 +1,9 @@
 # Hi there, I'm Mengouchi Mohamed El Amine ,They call me Amine 👋
 
+[![Website](https://img.shields.io/badge/Visit_my_page-ff2d3f?style=for-the-badge)](https://medma07.github.io)
+
+---
+
 **Electrical Engineering Student at USTO-MB | Embedded Systems & Instrumentation**
 
 I am a passionate engineering student from **Oran - Nedroma, Algeria**, currently studying at **University USTO-MB**. I specialize in **Instrumentation** and **Embedded Systems**, combining technical hardware skills with professional documentation design using **Adobe Ps/Ai**.
