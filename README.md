@@ -1,5 +1,6 @@
 # Hi there, I'm Mengouchi Mohamed El Amine ,They call me Amine 👋
-
+<div align="center">
+  
 [![Website](https://img.shields.io/badge/Visit_my_page-ff2d3f?style=for-the-badge)](https://medma07.github.io)
 
 ---
