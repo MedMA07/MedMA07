@@ -1,10 +1,12 @@
 # Hi there, I'm Mengouchi Mohamed El Amine ,They call me Amine 👋
 <div align="center">
   <a href="https://medma07.github.io">
-    <img src="https://img.shields.io/badge/Visit_my_page-ff2d3f?style=for-the-badge" width="350" alt="Website">
+    <img src="https://img.shields.io/badge/Visit_my_page-ff2d3f?style=for-the-badge" width="250" alt="Website">
   </a>
 </div>
+
 ---
+
 <div align="left ">
   
 **Electrical Engineering Student at USTO-MB | Embedded Systems & Instrumentation**
